@@ -1,0 +1,52 @@
+body {
+    font-family: Arial;
+    background-color: #504e4e;
+    margin: 0;
+}
+
+.container {
+    width: 300px;
+    margin: 100px auto;
+    padding: 20px;
+    background: rgb(246, 244, 244);
+    border-radius: 5px;
+    text-align: center;
+}
+
+input, textarea {
+    width: 100%;
+    margin: 8px 0;
+    padding: 8px;
+}
+
+button {
+    padding: 8px 12px;
+    margin: 5px;
+    cursor: pointer;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    background: #7f7f54;
+    color: white;
+    padding: 10px;
+}
+
+#seminarList {
+    padding: 20px;
+}
+
+.seminar {
+    background: rgb(118, 174, 182);
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="loadSeminars()">
+
+    <div class="nav">
+        <h2>Seminars</h2>
+        <div>
+            <button onclick="window.location='create.html'">Create Seminar</button>
+            <button onclick="logout()">Logout</button>
+        </div>
+    </div>
+
+    <div id="seminarList"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
